@@ -1,0 +1,18 @@
+{
+  "name": "social-page",
+  "version": "1.0.0",
+  "description": "learning EJS and templeting",
+  "license": "ISC",
+  "author": "Avinash Kumar Singh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1"
+  }
+}

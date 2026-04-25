@@ -1,0 +1,224 @@
+{
+  "users": [
+    {
+      "name": "user_1",
+      "followers": 1250,
+      "following": 300,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/101/400/400",
+          "likes": 230,
+          "comments": 12
+        },
+        {
+          "image": "https://picsum.photos/id/102/400/400",
+          "likes": 180,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "name": "user_2",
+      "followers": 3420,
+      "following": 410,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/103/400/400",
+          "likes": 540,
+          "comments": 34
+        },
+        {
+          "image": "https://picsum.photos/id/104/400/400",
+          "likes": 620,
+          "comments": 41
+        },
+        {
+          "image": "https://picsum.photos/id/900/400/400",
+          "likes": 710,
+          "comments": 52
+        }
+      ]
+    },
+    {
+      "name": "user_3",
+      "followers": 980,
+      "following": 150,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/106/400/400",
+          "likes": 120,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "name": "user_4",
+      "followers": 5600,
+      "following": 890,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/107/400/400",
+          "likes": 1200,
+          "comments": 85
+        },
+        {
+          "image": "https://picsum.photos/id/108/400/400",
+          "likes": 980,
+          "comments": 64
+        },
+        {
+          "image": "https://picsum.photos/id/109/400/400",
+          "likes": 1500,
+          "comments": 102
+        },
+        {
+          "image": "https://picsum.photos/id/110/400/400",
+          "likes": 1340,
+          "comments": 90
+        }
+      ]
+    },
+    {
+      "name": "user_5",
+      "followers": 2200,
+      "following": 500,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/111/400/400",
+          "likes": 320,
+          "comments": 18
+        },
+        {
+          "image": "https://picsum.photos/id/112/400/400",
+          "likes": 410,
+          "comments": 22
+        }
+      ]
+    },
+    {
+      "name": "user_6",
+      "followers": 780,
+      "following": 210,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/113/400/400",
+          "likes": 95,
+          "comments": 4
+        },
+        {
+          "image": "https://picsum.photos/id/114/400/400",
+          "likes": 110,
+          "comments": 7
+        },
+        {
+          "image": "https://picsum.photos/id/115/400/400",
+          "likes": 140,
+          "comments": 10
+        }
+      ]
+    },
+    {
+      "name": "user_7",
+      "followers": 9100,
+      "following": 1200,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/116/400/400",
+          "likes": 2500,
+          "comments": 210
+        },
+        {
+          "image": "https://picsum.photos/id/117/400/400",
+          "likes": 2700,
+          "comments": 230
+        },
+        {
+          "image": "https://picsum.photos/id/118/400/400",
+          "likes": 3000,
+          "comments": 260
+        },
+        {
+          "image": "https://picsum.photos/id/119/400/400",
+          "likes": 3200,
+          "comments": 280
+        },
+        {
+          "image": "https://picsum.photos/id/120/400/400",
+          "likes": 2900,
+          "comments": 240
+        }
+      ]
+    },
+    {
+      "name": "user_8",
+      "followers": 430,
+      "following": 180,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/121/400/400",
+          "likes": 60,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "name": "user_9",
+      "followers": 1500,
+      "following": 350,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/122/400/400",
+          "likes": 210,
+          "comments": 11
+        },
+        {
+          "image": "https://picsum.photos/id/123/400/400",
+          "likes": 260,
+          "comments": 15
+        },
+        {
+          "image": "https://picsum.photos/id/124/400/400",
+          "likes": 300,
+          "comments": 19
+        }
+      ]
+    },
+    {
+      "name": "user_10",
+      "followers": 6700,
+      "following": 980,
+      "posts": [
+        {
+          "image": "https://picsum.photos/id/125/400/400",
+          "likes": 1400,
+          "comments": 95
+        },
+        {
+          "image": "https://picsum.photos/id/126/400/400",
+          "likes": 1600,
+          "comments": 110
+        },
+        {
+          "image": "https://picsum.photos/id/127/400/400",
+          "likes": 1750,
+          "comments": 125
+        },
+        {
+          "image": "https://picsum.photos/id/128/400/400",
+          "likes": 1900,
+          "comments": 140
+        },
+        {
+          "image": "https://picsum.photos/id/129/400/400",
+          "likes": 2100,
+          "comments": 160
+        },
+        {
+          "image": "https://picsum.photos/id/130/400/400",
+          "likes": 2300,
+          "comments": 180
+        }
+      ]
+    }
+  ]
+}

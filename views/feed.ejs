@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Insta Feed</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* 🔍 Search */
+    .search-box {
+      display: flex;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+      border-radius: 5px 0 0 5px;
+    }
+
+    .search-box button {
+      padding: 10px;
+      background: #22c55e;
+      border: none;
+      cursor: pointer;
+      border-radius: 0 5px 5px 0;
+      font-weight: bold;
+    }
+
+    .results {
+      background: #1e293b;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .result-item {
+      padding: 10px;
+      border-bottom: 1px solid #334155;
+      cursor: pointer;
+    }
+
+    .result-item:hover {
+      background: #334155;
+    }
+
+    /* 📸 Post */
+    .post-card {
+      background: #1e293b;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .post-header {
+      padding: 10px;
+      font-weight: bold;
+      border-bottom: 1px solid #334155;
+      cursor: pointer;
+    }
+
+    .post-header:hover {
+      color: #22c55e;
+    }
+
+    .post img {
+      width: 100%;
+    }
+
+    .post-info {
+      padding: 10px;
+      font-size: 14px;
+      color: #cbd5f5;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 🔍 SEARCH -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search user...">
+    <button onclick="searchUser()">Search</button>
+  </div>
+
+  <div id="results" class="results"></div>
+
+  <!-- 📸 FEED -->
+  <% for(let id in instaData) { %>
+    <% let user = instaData[id]; %>
+
+    <% user.posts.forEach(post => { %>
+
+      <div class="post-card">
+
+        <!-- Username -->
+        <div class="post-header" onclick="goToUser('<%= id %>')">
+          @<%= id %>
+        </div>
+
+        <!-- Image -->
+        <div class="post">
+          <img src="<%= post.image %>" alt="post">
+        </div>
+
+        <!-- Info -->
+        <div class="post-info">
+          ❤️ <%= post.likes %> likes &nbsp;&nbsp;
+          💬 <%= post.comments %> comments
+        </div>
+
+      </div>
+
+    <% }) %>
+  <% } %>
+
+</div>
+
+<script>
+  const instaData = JSON.parse('<%- JSON.stringify(instaData) %>');
+
+  // 🔍 Search
+  function searchUser() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const resultsDiv = document.getElementById("results");
+
+    resultsDiv.innerHTML = "";
+    if (!input) return;
+
+    for (let id in instaData) {
+      let user = instaData[id];
+
+      if (id.toLowerCase().includes(input)) {
+        let div = document.createElement("div");
+        div.className = "result-item";
+        div.innerText = "@" + id;
+
+        div.onclick = () => {
+          window.location.href = "/social/" + id;
+        };
+
+        resultsDiv.appendChild(div);
+      }
+    }
+  }
+
+  let timeout;
+  document.getElementById("searchInput").addEventListener("input", () => {
+    clearTimeout(timeout);
+    // storing it in variable and clear the value after every input it called Debouncing. this tecnique ensure that a function is executed only after a specified delay has passed since the last time it was invoked.
+    timeout = setTimeout( () => {
+      searchUser();
+    },500);
+  });
+
+  // 👤 Go to profile
+  function goToUser(id) {
+    window.location.href = "/social/" + id;
+  }
+</script>
+
+</body>
+</html>

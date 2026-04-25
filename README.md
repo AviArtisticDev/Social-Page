@@ -98,7 +98,6 @@ User data is stored in `users.json` using this shape:
 
 - `npm start` - starts the Express server
 - `npm run dev` - starts the server with Nodemon
-- `npm test` - placeholder test script from `package.json`
 
 ## Purpose
 
